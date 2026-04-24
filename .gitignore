@@ -1,7 +1,7 @@
-.kiro/aws-aidlc-rule-details/
 __pycache__/
 *.pyc
 .venv/
 aidlc-docs/
 .env
 DEMO-SCRIPT.md
+DEMO-SCRIPT.pdf

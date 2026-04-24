@@ -8,9 +8,10 @@ A lightweight REST API that retrieves and normalizes PNR (Passenger Name Record)
 
 | Term | Definition |
 |------|-----------|
-| **PNR** | Passenger Name Record — a 6-character alphanumeric booking reference (e.g., `ABC123`). Each GDS uses its own format but all are 6 chars. |
-| **GDS** | Global Distribution System — centralized reservation platforms (Sabre, Amadeus, Travelport/Galileo). |
-| **Record Locator** | Synonym for PNR reference. May differ between airline and GDS (cross-reference exists). |
+| **PNR** | Passenger Name Record — the core booking object in any GDS containing itinerary, passengers, ticketing, and remarks. |
+| **Record Locator** | The 6-character alphanumeric reference to a PNR, called **Record Locator** in Amadeus (e.g., `XYZABC`), **Confirmation Number** in Sabre, **PNR Locator** in Travelport. Format: `[A-Z0-9]{6}`. |
+| **GDS** | Global Distribution System — centralized reservation platforms (Amadeus 1A, Sabre 1S, Travelport/Galileo 1G). |
+| **Cryptic Commands** | Native GDS command language. Amadeus example: `RT{locator}` to retrieve a PNR, `DO` to display itinerary. |
 | **Segment** | A single flight leg within an itinerary (e.g., CDG→LHR on AF1234). |
 | **SSR** | Special Service Request — passenger-specific requests (meals, wheelchair, infant). |
 | **OSI** | Other Service Information — free-text notes in the PNR. |
